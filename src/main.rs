@@ -1,6 +1,1 @@
-
-use bevy::prelude::*;
-
-fn main() {
-    wild_forest::run();
-}
+pub fn run() {
