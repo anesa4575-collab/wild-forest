@@ -1,5 +1,12 @@
 use bevy::prelude::*;
 
+#[bevy_main]
+fn main() {
+    run();
+}
+
+pub fn run() {
+
 const BG: Color = Color::srgb(0.055, 0.075, 0.065);
 const PANEL: Color = Color::srgb(0.10, 0.14, 0.12);
 const BTN: Color = Color::srgb(0.18, 0.25, 0.20);
