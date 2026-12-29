@@ -1,1 +1,3 @@
-pub fn run() {
+fn main() {
+    wild_forest::run();
+}
