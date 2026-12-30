@@ -2,7 +2,7 @@
 use bevy::prelude::*;
 
 #[bevy_main]
-fn main() {
+pub fn main() {
     run();
 }
 
