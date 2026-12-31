@@ -72,21 +72,17 @@ enum Action {
 
 pub fn run() {
     App::new()
-        .add_plugins(DefaultPlugins.set(WindowPlugin {
-            primary_window: Some(Window {
-                title: "WILD FOREST".into(),
-                resolution: (1280., 720.).into(),
-                ..default()
-            }),
-            ..default()
-        }))
+        .add_plugins(DefaultPlugins)
         .init_resource::<GameData>()
         .add_systems(Startup, setup)
-        .add_systems(Update, (
-            button_system,
-            refresh_ui,
-            camera_controls,
-        ))
+        .add_systems(
+            Update,
+            (
+                button_system,
+                refresh_ui,
+                camera_controls,
+            ),
+        )
         .run();
 }
 
